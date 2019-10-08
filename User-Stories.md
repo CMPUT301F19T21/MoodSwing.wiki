@@ -18,13 +18,66 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.04.01 |
-| Description | As a participant, I want to edit the details of a given mood event of mine, because I might change my mind about how I felt, or made a spelling error. |
+| Description | As a participant, I want to edit the details of a given mood event of mine, because I might have changed my mind about how I felt, or made an error. |
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.05.01 |
 | Description | As a participant, I want to delete a given mood event of mine so if I no longer want to share a mood with the app and my followers, I can remove it completely.  |
 
+
+## Other Mood Details
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 02.01.01 |
+| Description | As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) so I can write how I felt in greater detail if the emoticon didn't feel sufficient. |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 02.02.01 |
+| Description | As a participant, I want to express the reason why for a mood event using a photograph because a picture might convey my mood better than words. |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 02.03.01 |
+| Description | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can give more details about my mood. |
+
+## Profile
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 03.01.01 |
+| Description | As a user, I want a profile with a unique username so I don't get mixed up with any other user. |
+
+## Mood History
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 04.01.01 |
+| Description | As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see how I recently felt first. |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 04.02.01 |
+| Description | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state so I can revisit certain states quickly. |
+
+## Mood Following And Sharing
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 05.01.01 |
+| Description | As a participant, I want to ask another participant to follow their most recent mood event so I can keep track of specific participants. |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 05.02.01 |
+| Description | As a participant, I want to grant another participant permission to follow my most recent mood event so other participants can keep track of my moods. |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 05.03.01 |
+| Description | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) so I can see who has most recently updated their moods quickly. |
 
 
 
