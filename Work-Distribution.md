@@ -1,4 +1,4 @@
-# Part2
+# Part 2
 
 ### Gengyuan
 - User Interface Mock-up
