@@ -1,22 +1,22 @@
-Part2
+# Part2
 
-Gengyuan
+### Gengyuan
 - User Interface Mock-up
 - backlog
 
-Vinny
+### Vinny
 - user stories
 - backlog
 
-Dan Zhang
+### Dan Zhang
 - UML
 
-Jamie Kim
+### Jamie Kim
 - User Interface Mock-up
 - Glossary
 
-Yahya
+### Yahya
 - Glossary
 
-Yinsong Tang
+### Yinsong Tang
 - UML
