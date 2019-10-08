@@ -79,5 +79,22 @@
 | User Story ID | US 05.03.01 |
 | Description | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) so I can see who has most recently updated their moods quickly. |
 
+## Geolocation and Maps
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 06.01.01 |
+| Description | As a participant, I want to optionally attach my current location to a mood event so I can track where I've been |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 06.02.01 |
+| Description | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) so I can see how different places made me feel at a glance. |
+
+| Type | Description |
+| -- | -- |
+| User Story ID | US 06.03.01 |
+| Description | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) so I can see how others felt at specific places. |
+
 
 
