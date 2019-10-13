@@ -27,4 +27,3 @@ Password used for login.
 
 ## Map
 A visual representation of where your Mood Events were posted. Grabbed using location features.
-
