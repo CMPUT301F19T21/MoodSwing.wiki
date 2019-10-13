@@ -25,5 +25,9 @@ Password used for login.
 
 # View
 
+### Login Screen
+The screen allowed users to sign in by input password and username.
+A sign-up button allowed users to register a new account.
+
 ### Map
 A visual representation of where your Mood Events were posted. Grabbed using location features.
