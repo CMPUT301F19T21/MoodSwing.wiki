@@ -20,3 +20,4 @@
 
 ### Yinsong Tang
 - UML
+- Glossary
