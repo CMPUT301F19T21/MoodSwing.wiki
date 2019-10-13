@@ -1,5 +1,3 @@
-# MoodSwing
-
 # Mood Profile
 
 ### Mood 
