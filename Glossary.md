@@ -17,10 +17,10 @@ A social situation can be posted within the Mood Event, alongside the mood. It s
 
 # User profile
 
-Username
+## Username
 A unique identifier which represents a user.
 
-Password
+## Password
 Password used for login.
 
 # View
