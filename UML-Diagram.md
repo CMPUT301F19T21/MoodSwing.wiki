@@ -1,3 +1,3 @@
 UML Diagram first draft
-![Image](http://drive.google.com/uc?export=view&id=1s262hOhfsA6Ip_pVMbQ9BpAjpDEm6Xfp)
 
+[Google Drive File](https://drive.google.com/open?id=1s262hOhfsA6Ip_pVMbQ9BpAjpDEm6Xfp)
