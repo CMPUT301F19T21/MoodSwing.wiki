@@ -35,3 +35,26 @@ A sign-up button allowed users to register a new account.
 
 ### Map
 A visual representation of where your Mood Events were posted. Grabbed using location features.
+
+Registration Screen
+The registration screen is where the User will create an account to be able to use MoodSwing. 
+
+Main Screen
+The main screen is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will show the current mood, along with navigation features and interactions with Mood. 
+
+
+My Profile Screen
+The My Profile Screen is the standard profile screen. Here the user can view and edit their own profile. It is useful as a User can easily view your own Username and Profile picture.
+
+Add/Edit Mood Screen
+This screen is where the functionality for editing and adding Mood Events will be available to Users. It allows you to fill every option that would fill up a Mood Event.
+
+Delete Mood Screen 
+This screen deletes Mood Events previously created by users
+
+Following screen
+This screen allows Users to view the Moods of the people they are following, which can further be used to view their profiles.
+
+Follower screen
+This screen allows Users to view who is following them.
+
