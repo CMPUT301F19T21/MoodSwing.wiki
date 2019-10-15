@@ -23,9 +23,27 @@ A unique identifier which represents a user.
 ### Password
 Password used for login.
 
+### User
+The user option opens the My Profile Screen.
+
+### Mood History
+The Mood History option opens the The Mood History List.
+
+
 # Process
 
-### login
+### Register
+The Register Option opens the Registration Screen.
+
+### Login
+The Login Option opens the Login Screen.
+
+### Add/Edit Mood
+The Add/Edit Mood Option opens the Add/Edit Mood screen.
+
+### Delete Mood
+The Delete Mood Option opens the Delete Mood screen.
+
 
 # View
 
