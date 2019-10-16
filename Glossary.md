@@ -24,7 +24,7 @@ A unique identifier which represents a user.
 Password used for login.
 
 ### User
-Any person or organization that uses SkipTheLibrary.
+Any person or organization that uses MoodSwing.
 
 ### Mood History
 The Mood History option opens the The Mood History List.
