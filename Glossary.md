@@ -3,7 +3,7 @@
 ### Mood 
 Mood is referring to a real-life emotion. For example, Happy, Sad, Angry , etc.. This is the main way of communication in this app, as the app allows you to display your mood.
 
-###Mood Event
+### Mood Event
 A Mood Event is what is being posted. If a user wants adds Mood to their page, they post a Mood Event. If a user wants to update their Mood, they update the Mood Event. 
 
 
@@ -29,9 +29,6 @@ Password used for login.
 
 ### User
 Any person or organization that uses MoodSwing.
-
-### Mood History
-The Mood History option opens the The Mood History List.
 
 
 # Process
@@ -59,11 +56,7 @@ A sign-up button allowed users to register a new account.
 The registration screen is where the User will create an account to be able to use MoodSwing. 
 
 ### Main Screen
-The main screen is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will show the current mood, along with navigation features and interactions with Mood.
-
-###Mood History View
-This is a view showing a list of all previous Mood Events
-
+The main screen is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will show the current mood, along with navigation features and interactions with Mood. It will also show a history of all previous mood events.
 
 ### My Profile Screen
 The My Profile Screen is the standard profile screen. Here the user can view and edit their own profile. It is useful as a User can easily view your own Username and Profile picture.
