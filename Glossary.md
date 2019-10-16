@@ -1,3 +1,12 @@
+# People
+
+### User
+Any person or organization that uses MoodSwing.
+
+### Follower
+
+### Following
+
 # Mood Profile
 
 ### Mood 
@@ -27,9 +36,6 @@ A unique identifier which represents a user.
 ### Password
 Password used for login.
 
-### User
-Any person or organization that uses MoodSwing.
-
 
 # Process
 
@@ -44,6 +50,15 @@ The Add/Edit Mood Option opens the Add/Edit Mood screen.
 
 ### Delete Mood
 The Delete Mood Option opens the Delete Mood screen.
+
+### Follow Request
+
+### Accept Request
+
+### Reject Request
+
+### Notification
+A message which alerts the user of critical information.
 
 
 # View
