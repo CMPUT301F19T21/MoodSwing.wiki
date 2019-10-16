@@ -3,6 +3,10 @@
 ### Mood 
 Mood is referring to a real-life emotion. For example, Happy, Sad, Angry , etc.. This is the main way of communication in this app, as the app allows you to display your mood.
 
+###Mood Event
+A Mood Event is what is being posted. If a user wants adds Mood to their page, they post a Mood Event. If a user wants to update their Mood, they update the Mood Event. 
+
+
 ### Location
 Location simply uses location features to know where the mood event was posted. This can be displayed in the Map.
 
