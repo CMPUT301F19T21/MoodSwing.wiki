@@ -2,6 +2,9 @@
 
 ### Gengyuan
 - User Interface Mock-up
+  - story boards
+  - design doc
+  - user flow
 - story points
 
 ### Vinny
@@ -13,6 +16,10 @@
 
 ### Jamie Kim
 - User Interface Mock-up
+  - figma draft
+  - design doc
+  - user flow
+- story points
 
 ### Yahya
 - Glossary
