@@ -10,6 +10,7 @@
 
 ![overview1](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview1.png)
 ![overview2](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview2.png)
+![overview3](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview3.png)
 
 
 ## Story Board Use Case Flows:
