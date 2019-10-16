@@ -2,7 +2,7 @@
 
 ### Gengyuan
 - User Interface Mock-up
-- backlog
+- story points
 
 ### Vinny
 - user stories
@@ -13,10 +13,10 @@
 
 ### Jamie Kim
 - User Interface Mock-up
-- Glossary
 
 ### Yahya
 - Glossary
+- story points
 
 ### Yinsong Tang
 - UML
