@@ -12,6 +12,46 @@
 | User Story ID | US 01.02.01 |
 | Description | As a participant, I want consistent emoticons and colours to depict and distinguish the emotional states in any view, so that my emotional states can be determined at a glance. |
 
+
+
+
+010101
+	2,3,2,2,5,3
+010201
+	1,1,1,3,1,2,
+010301
+	4,5,4,4,5,3
+010401
+	2,2,3,3,2,2
+010501
+	1,2,2,4,1,3
+020101
+	1,1,1,1,1,1
+020201
+	4,5,3,5,4,7
+020301
+	1,2,1,1,1,4
+030101
+	1,1,3,3,2,2
+040101
+	7,6,3,7,5,8
+040201
+	6,5,7,7,5,7
+050101
+	5,5,4,5,6,4
+050201
+	5,6,6,5,7,5
+050301
+	5,4,3,5,4,6
+060101
+	5,8,7,9,8,9
+060201
+	10,10,10,10,10,10
+060301
+	2,10,4,6,4,7
+
+
+
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.03.01 |
