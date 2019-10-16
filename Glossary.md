@@ -7,7 +7,7 @@ Mood is referring to a real-life emotion. For example, Happy, Sad, Angry , etc..
 Location simply uses location features to know where the mood event was posted. This can be displayed in the Map.
 
 ### Time
-The date that a Mood being posted
+The Time associated with a Mood
 
 ### Publisher
 The user who publishes a Mood
