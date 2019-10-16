@@ -55,7 +55,10 @@ A sign-up button allowed users to register a new account.
 The registration screen is where the User will create an account to be able to use MoodSwing. 
 
 ### Main Screen
-The main screen is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will show the current mood, along with navigation features and interactions with Mood. 
+The main screen is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will show the current mood, along with navigation features and interactions with Mood.
+
+###Mood History View
+This is a view showing a list of all previous Mood Events
 
 
 ### My Profile Screen
