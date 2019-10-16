@@ -24,7 +24,7 @@ A unique identifier which represents a user.
 Password used for login.
 
 ### User
-The user option opens the My Profile Screen.
+Any person or organization that uses SkipTheLibrary.
 
 ### Mood History
 The Mood History option opens the The Mood History List.
