@@ -2,8 +2,8 @@
 
 [Design description](https://docs.google.com/document/d/1Dwi_TQ0MUzC4qFdAY1LgKOJHB3PYtAJ3EcIsCzsiLfE/edit?usp=sharing)
 
-## Design Draft:
-[Figma Draft](https://www.figma.com/file/EhOMWKD0DZusxaiapcM7he/MoodSwing?node-id=0%3A1)
+## Adobe XD file download:
+[UI-Mockup download link](https://drive.google.com/file/d/11CuUaHU9hwmkHY5GP1bemGIIHSnov_Fs/view?usp=sharing)
 ## Story Board Screen Descriptions:
 
 
