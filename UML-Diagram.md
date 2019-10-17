@@ -1,5 +1,5 @@
 UML Diagram first draft
 
-[Google Drive File](https://drive.google.com/open?id=1s262hOhfsA6Ip_pVMbQ9BpAjpDEm6Xfp)
+[Google Drive File](https://drive.google.com/open?id=13vEuYn79Yu3dO_n4xpb7VYkKCmeQ8wvL)
 
-![](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/doc/UML-%20CMPUT301.png)
+![](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/doc/Copy%20of%20UML-%20CMPUT301.png)
