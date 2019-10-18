@@ -70,24 +70,24 @@ A sign-up button allowed users to register a new account.
 ### Registration Screen
 The registration screen is where the User will create an account to be able to use MoodSwing. 
 
-### Main Screen/Mood History
-The main screen is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will show the current mood, along with navigation features and interactions with Mood. It will also show a history of all previous mood events.
+### Mood History
+The mood history is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will also show a history of all previous mood events.
 
 ### My Profile Screen
-The My Profile Screen is the standard profile screen. Here the user can view and edit their own profile. It is useful as a User can easily view your own Username and Profile picture.
+The My Profile Screen is the standard profile screen. Here the user can view and edit their own profile.
+
+### Mood Event Screen
+Mood Event Screen has the detailed view of a mood event. It contains all the information that user has entered for a mood event.
 
 ### Add/Edit Mood Screen
 This screen is where the functionality for editing and adding Mood Events will be available to Users. It allows you to fill every option that would fill up a Mood Event.
 
-### Delete Mood Screen 
-This screen deletes Mood Events previously created by users
+### Following Recent Mood Screen
+This screen contains a list of the most recent mood event from the people you are following.
 
-### Following screen
-This screen allows Users to view the Moods of the people they are following, which can further be used to view their profiles.
+### Following Management Screen
+This screen allows user to send following request to another user, manage following request from other users, and unfollow a user.
 
-### Follower screen
-This screen allows Users to view who is following them.
-
-### Map
-A visual representation of where your Mood Events were posted. Grabbed using location features.
+### Map Screen
+This screen will display all the mood events that has a deo location on the map. user can click on a mood event to get the detailed view.
 
