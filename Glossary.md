@@ -4,9 +4,9 @@
 Any person or organization that uses MoodSwing.
 
 ### Follower
-
+Someone(Another user) who has subscribed and is receiving updates on a users current mood.
 ### Following
-
+Someone(Another user) who a user is subscribed to and is receiving updates of their mood.
 # Mood Profile
 
 ### Mood 
