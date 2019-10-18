@@ -16,4 +16,4 @@
 
 
 ## Story Board Use Case Flows:
-![overview3](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview3.png)
+![flow](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/useCaseFlow/flow.png)
