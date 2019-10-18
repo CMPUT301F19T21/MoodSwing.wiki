@@ -5,6 +5,7 @@ Any person or organization that uses MoodSwing.
 
 ### Follower
 Someone(Another user) who has subscribed and is receiving updates on a users current mood.
+
 ### Following
 Someone(Another user) who a user is subscribed to and is receiving updates of their mood.
 # Mood Profile
@@ -13,20 +14,29 @@ Someone(Another user) who a user is subscribed to and is receiving updates of th
 Mood is referring to a real-life emotion. For example, Happy, Sad, Angry , etc.. This is the main way of communication in this app, as the app allows you to display your mood.
 
 ### Mood Event
-A Mood Event is what is being posted. If a user wants adds Mood to their page, they post a Mood Event. If a user wants to update their Mood, they update the Mood Event. 
+A Mood Event is a collection of information. Besides the mood, a mood event contains additional information of date, time, reason, social situation, geo location, and photograph.
+If a user wants adds Mood to their page, they post a Mood Event. If a user wants to update their Mood, they update the Mood Event.
 
+### Time and Date
+The Time and Date when a mood event happens.
 
 ### Location
-Location simply uses location features to know where the mood event was posted. This can be displayed in the Map.
+Where the mood event happens.
 
-### Time
-The Time associated with a Mood
+### Reason
+A brief (3 words) textual explanation of a mood event.
+
+### Social Situations
+It specifies if the mood occurred alone, with another person, with a group of people, or in a crowd.
+
+
+### Photograph
+A photo related to the mood event.
 
 ### Publisher
 The user who publishes a Mood
 
-### Social Situations
-A social situation can be posted within the Mood Event, alongside the mood. It specifies if the mood occurred alone, with another person, with a group of people, or in a crowd.
+
 
 # User profile
 
@@ -40,25 +50,25 @@ Password used for login.
 # Process
 
 ### Register
-The Register Option opens the Registration Screen.
+Create new user profile for a new user.
 
 ### Login
-The Login Option opens the Login Screen.
+The action where the system identifying the user by username and password.
 
-### Add/Edit Mood
-The Add/Edit Mood Option opens the Add/Edit Mood screen.
+### Add Mood
+Adding a new mood event.
 
 ### Delete Mood
-The Delete Mood Option opens the Delete Mood screen.
+The deletion of selected Mood(s).
 
-### Follow Request
+### Following Request
 The Follow Request Option sends a notification to the receiving user, asking if they will allow the sending user to see their mood status.
-### Accept Request
+
+### Accepting a Request
 The Accept Request Option appears on the receiving user's app after a Follow Request has been sent. It allows the receiving user to make the sending user into a Follower.
-### Reject Request
+
+### Rejecting Request
 The Reject Request Option appears on the receiving user's app after a Follow Request has been sent. It refuses the Follow Request and doesn't allow the sending user to see the receiving user's mood.
-### Notification
-A message which alerts the user of critical information.
 
 
 # View
