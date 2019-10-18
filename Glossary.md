@@ -52,11 +52,11 @@ The Add/Edit Mood Option opens the Add/Edit Mood screen.
 The Delete Mood Option opens the Delete Mood screen.
 
 ### Follow Request
-
+The Follow Request Option sends a notification to the receiving user, asking if they will allow the sending user to see their mood status.
 ### Accept Request
-
+The Accept Request Option appears on the receiving user's app after a Follow Request has been sent. It allows the receiving user to make the sending user into a Follower.
 ### Reject Request
-
+The Reject Request Option appears on the receiving user's app after a Follow Request has been sent. It refuses the Follow Request and doesn't allow the sending user to see the receiving user's mood.
 ### Notification
 A message which alerts the user of critical information.
 
