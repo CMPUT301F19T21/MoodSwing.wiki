@@ -17,7 +17,7 @@
 
 ### Dan Zhang
 - UML Class Diagram
--Story points
+- Story points
 
 ### Jamie Kim
 - User Interface Mock-up
