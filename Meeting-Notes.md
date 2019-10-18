@@ -14,6 +14,7 @@
   - User Stories rationale
   - Risk level of each story point using Trello
 - Story points
+- Story boards use cases flow
 
 ### Dan Zhang
 - UML Class Diagram
