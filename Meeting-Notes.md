@@ -3,9 +3,10 @@
 ## October 8 - 14
 ### Gengyuan
 - User Interface Mock-up
-  - Story boards
+  - UI design discussion 
   - Design doc
-  - User flow
+  - Creating UI Mock-up boards
+  - Story Boards
 - Story points
 
 ### Vinny
@@ -14,16 +15,16 @@
   - Risk level of each story point using Trello
 - Story points
 
-
 ### Dan Zhang
 - UML Class Diagram
 - Story points
 
 ### Jamie Kim
 - User Interface Mock-up
-  - Figma draft
+  - UI design discussion
   - Design doc
-  - User flow
+  - Creating figma draft
+  - Story boards use cases flow
 - Story points
 
 ### Yahya
