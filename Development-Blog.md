@@ -1,5 +1,5 @@
 # Notes
-### known bugs:
+### Known bugs:
 * None
 
 ### Following feature:
@@ -20,6 +20,9 @@
 
 ### Editing feature:
 * need a better editing solution (maybe a dialogfragment or make detailed mood fragment versatile)
+
+### Deletion:
+* adding multiple select deletion support
 
 ### Map screen:
 * currently map screen will cause an error message "set_timerslack_ns write failed: operation not permitted" every time you get back from the map screen, it maybe caused by the xml layout file of the mapScreen / lifecycle of mapscreen/ google map api related / other. Will look into it in the future. (not causing instibility/ TA says its ok) 
