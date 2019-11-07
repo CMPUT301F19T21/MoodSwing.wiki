@@ -1,4 +1,6 @@
 # Notes
+### known bugs:
+* None
 
 ### Following feature:
 * need modify reg screen make sure username unique, since sending request rely on username
