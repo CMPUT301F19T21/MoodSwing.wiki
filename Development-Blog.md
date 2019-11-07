@@ -1,0 +1,38 @@
+# Notes
+
+### Following feature:
+* need modify reg screen make sure username unique, since sending request rely on username
+* (optional) when sending a request, check if username exist and prompt user to re enter.
+* need to set up rules so you dont send request to people that are already in your following list (including youself)
+* adding unfollow feature, so a user can unfollow someone
+* (optional) adding drop out feature and a new list in managementscreen showing who is following you, so you can stop someone who is in your permittedList from following
+* (optional) add a pop up notification fragment on mainactivity, so when the first time there is a new request, user will get a pop window (when they are in mainactivity or as soon as they get back to mainactivity).
+
+### Management Screen:
+* add "profile viewing" fragment for every user request and following
+
+### Filter feature (part 4):
+* implement this feature
+* solve the conflicts between following and filter feature, (ideas: 1. nest a query in following feature, so it is indipendent of local data 2. hide cardView instead of not creating them)
+* UI design - a fragment with buttons, each button corresponding to one mood. icon can be imported by vector asserts and then make them all grey.
+
+### Editing feature:
+* need a better editing solution (maybe a dialogfragment or make detailed mood fragment versatile)
+
+### Map screen:
+* currently map screen will cause an error message "set_timerslack_ns write failed: operation not permitted" every time you get back from the map screen, it maybe caused by the xml layout file of the mapScreen / lifecycle of mapscreen/ google map api related / other. Will look into it in the future. (not causing instibility/ TA says its ok) 
+
+### General:
+* clean code, reduce redundancy
+* better documentation
+* group layout/class to package for better readability
+* naming consistency (for views and variables)
+* replace naive code with better algorithm
+
+### UI:
+* adding animation
+* icon design
+* continue perfect UI layout for less glitch
+
+
+
