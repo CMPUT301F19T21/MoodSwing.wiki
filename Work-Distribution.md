@@ -42,6 +42,13 @@
 ### Gengyuan
 
 ### Vinny
+- Documentation
+- Unit/Intent Testing
+- UML fixes
+- Part 2 feedback fixes(User Stories/Risk assessment)
+- UI Icons using Adobe XD
+- First iteration of addMood and functionality (replaced by better UI)
+- Custom Spinner for social situation
 
 ### Dan Zhang
 
