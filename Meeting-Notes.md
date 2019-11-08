@@ -45,7 +45,7 @@ Continuing tasks from last week and progress check. Completed story points toget
 
 To do this week: Login page with firebase functionality, mood history page(recycle view for list), add view delete view functionality, edit view page, filter,  profile page. Meetup on Wednesday. 
 
-## October 29 - 4
+## October 29 - November 4
 
 Our plan for part 3 - [Google doc](https://docs.google.com/document/d/1MreLCUg52nRnhbjDfS_koX0Rdyk7egTkDpblBcCTF0s/edit?ts=5db0dcd7)
 
@@ -101,3 +101,7 @@ This part is not necessary but it could be a part of our special features
 ### Profile fragment and refine navigation bar 
 
 ### Firestore security rules 
+
+## November 5 - November 8(Part 3 due date)
+
+Continuation of tasks from last week. 
