@@ -3,7 +3,7 @@
 | User Story ID | Summary | Story Points | Completed? |
 | -- | -- | -- | -- |
 | US 01.01.01 | Add mood event to mood history | 3 | Yes |
-| US 01.02.01 | display emoticons and colours to distinguish the emotional states| 2| Yes |
+| US 01.02.01 | display emoticons and colours to distinguish the emotional states| 2 | Yes |
 | US 01.03.01 | view mood event details| 4 | Yes |
 | US 01.04.01 | edit the details of a given mood event from mood history| 2 | Yes |
 | US 01.05.01 | delete a given mood event| 2 | Yes |
