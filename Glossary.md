@@ -1,13 +1,14 @@
 # People
 
-### User
+### Participants/User
 Any person or organization that uses MoodSwing.
 
 ### Follower
-Someone(Another user) who has subscribed and is receiving updates on a users current mood.
+Someone(Another user) who has subscribed user and is receiving updates on user's recent mood event.
 
 ### Following
 Someone(Another user) who a user is subscribed to and is receiving updates of their mood.
+
 # Mood Profile
 
 ### Mood 
@@ -29,23 +30,24 @@ A brief (3 words) textual explanation of a mood event.
 ### Social Situations
 It specifies if the mood occurred alone, with another person, with a group of people, or in a crowd.
 
-
 ### Photograph
 A photo related to the mood event.
 
 ### Publisher
 The user who publishes a Mood
 
-
-
 # User profile
+## User email
+A unique email that is used to regiester MoodSwing account
+
+## UID
+An unique auto generated ID for every account. It is part of the matedata from firebase auth. 
 
 ### Username
 A unique identifier which represents a user.
 
 ### Password
 Password used for login.
-
 
 # Process
 
@@ -69,7 +71,6 @@ The Accept Request Option appears on the receiving user's app after a Follow Req
 
 ### Rejecting Request
 The Reject Request Option appears on the receiving user's app after a Follow Request has been sent. It refuses the Follow Request and doesn't allow the sending user to see the receiving user's mood.
-
 
 # View
 
