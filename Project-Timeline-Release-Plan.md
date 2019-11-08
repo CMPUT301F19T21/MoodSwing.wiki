@@ -26,3 +26,5 @@
 | US 04.02.01 | filter mood events| 6 | No |
 | US 06.02.01 | see a map of mood events (with their emotional states)| 10 | No |
 | US 06.03.01 | see a map of mood events (with ecmotional states and username) | 6 | No |
+
+### Part 4 total points: 31
