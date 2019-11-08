@@ -24,18 +24,10 @@ Making test cases
 ### Wiki update
 
 UI update, UML update, US checkpoint (what are done and what are missing)
-
-Adding more mood emoticons (in love, hungry, feeling sick, etc)
                      
-###    Followers/Following Functionality
-
-Adding followers and following database
-
 ### Adding functionality
 
 Uploading photographs are not necessary for part 3 (for now)
-
-Social situations
 
 Able to turn on/off the switch to allow/deny GPS, social situation, reason for the mood
 
@@ -70,5 +62,8 @@ This part is not necessary but it could be a part of our special features
 ### Firestore security rules 
 
 ## November 5 - November 8(Part 3 due date)
+###    Followers/Following Functionality
 
-Continuation of tasks from last week. 
+Adding followers and following database
+
+### Wiki update
