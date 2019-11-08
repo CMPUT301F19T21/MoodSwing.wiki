@@ -13,6 +13,8 @@
 | US 05.03.01 | view other participants' most recent mood event list| 6 | Yes |
 | US 06.01.01 | attach current location to a mood event| 3 | Yes |
 
+### Part 3 total points: 43
+
 ## Planned to Release in Part 4
 
 | User Story ID | Summary | Story Points | Completed? |
