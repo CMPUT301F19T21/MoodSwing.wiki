@@ -37,10 +37,10 @@ A photo related to the mood event.
 The user who publishes a Mood
 
 # User profile
-## User email
+### User email
 A unique email that is used to regiester MoodSwing account
 
-## UID
+### UID
 An unique auto generated ID for every account. It is part of the matedata from firebase auth. 
 
 ### Username
@@ -62,6 +62,11 @@ Adding a new mood event.
 
 ### Delete Mood
 The deletion of selected Mood(s).
+
+## Following
+
+### Following
+Someone the user is subscribed to and is receiving updates of their most recent mood event.
 
 ### Following Request
 The Follow Request Option sends a notification to the receiving user, asking if they will allow the sending user to see their mood status.
@@ -101,4 +106,19 @@ This screen allows user to send following request to another user, manage follow
 
 ### Map Screen
 This screen will display all the mood events that has a deo location on the map. user can click on a mood event to get the detailed view.
+
+# Firestore Data Structure Naming:
+## Collections:
+### users
+a collection contains documents of users
+### MoodEvents:
+a sub collection inside a user doc contains documents of user's mood events
+### following:
+a sub collection inside a user doc contains documents of users that they are following
+### followingMoodList:
+a sub collection inside a user doc contains documents of the most recent mood event from every user in following collection
+### permittedList
+a sub collection inside a user doc contains documents of users that have been granted permission for following current user
+### mailbox
+a sub collection inside a user doc contains documents of following requests
 
