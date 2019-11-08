@@ -14,7 +14,7 @@
 - Object-Oriented Analysis
 - Glossary and information Sources
 ### Project Part 3 Deliverables:
-- Object-Oriented Design
-- Product Backlog
-- User Interface Mockups and Storyboard Sequences:
-- Sprint Planning and Reviews
+- [Object-Oriented Design](https://github.com/CMPUT301F19T21/MoodSwing/wiki/UML-Diagram)
+- [Timeline Release Plan] (https://github.com/CMPUT301F19T21/MoodSwing/wiki/Project-Timeline-Release-Plan)
+- [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T21/MoodSwing/wiki/User-Interface-Mockups)
+- [Meeting Notes](https://github.com/CMPUT301F19T21/MoodSwing/wiki/Meeting-Notes)
