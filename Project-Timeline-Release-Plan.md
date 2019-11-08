@@ -7,8 +7,6 @@
 | US 01.03.01 | view mood event details| 4 | Yes |
 | US 01.04.01 | edit the details of a given mood event from mood history| 2 | Yes |
 | US 01.05.01 | delete a given mood event| 2 | Yes |
-
-
 | US 04.01.01 | add mood history List| 6 | Yes |
 | US 05.01.01 | follow other's mood event | 8 | Yes |
 | US 05.02.01 | give permission to other to follow user's mood event | 7 | Yes |
