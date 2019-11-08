@@ -14,52 +14,38 @@ To do this week: Login page with firebase functionality, mood history page(recyc
 
 ## October 29 - November 4
 
-Our plan for part 3 - [Google doc](https://docs.google.com/document/d/1MreLCUg52nRnhbjDfS_koX0Rdyk7egTkDpblBcCTF0s/edit?ts=5db0dcd7)
+additional planning plan for part 3 - [Google doc](https://docs.google.com/document/d/1MreLCUg52nRnhbjDfS_koX0Rdyk7egTkDpblBcCTF0s/edit?ts=5db0dcd7)
 
 ### Address Feedback from Project Part 2
 
 ### Testing
-Making test cases
+- Making test cases
 
 ### Wiki update
+- regualr update
 
-UI update, UML update, US checkpoint (what are done and what are missing)
+### set up firebase firestore
+- finish up login and reg screen
+- finish "communicator" class
+
                      
 ### Adding functionality
+- finish MainActivity navigation
+- finish Mood history fragment
+- finish Adding Mood Activity
+- finish Detailed Mood Fragment
+- start implementing map Activity
+- change the deisgn of adding mood Activity so data and time cannot be modified later (as user requested on eclass)
+- finish mood history screen sweep delete
 
-Uploading photographs are not necessary for part 3 (for now)
-
-Able to turn on/off the switch to allow/deny GPS, social situation, reason for the mood
-
-Ui
-
-Proper adding function
+### UI
+- finish UI layout for MainActivity and its fragments
+- export Icons and resourses from XD
 
 ### Edit functionality
+- start implementing edit fuctionality
 
-In progress
-
-### Map Update
-
-When clicked, it takes you to the map with multiple markers located on google maps
-
-All of MY moods displayed on the map when map button is clicked from the main page
-
-Most recent mood of your following are displayed when the map is clicked from the following page
-
-Display the name of the closest place (UofA, Whyte ave, Parsons road, etc)
-
-### Date & time are consistent 
-
-Cannot be edited
-
-### Able to update email, username, and password
-
-This part is not necessary but it could be a part of our special features
-
-### Profile fragment and refine navigation bar 
-
-### Firestore security rules 
+### start refine UML
 
 ## November 5 - November 8(Part 3 due date)
 ###    Followers/Following Functionality
@@ -67,3 +53,6 @@ This part is not necessary but it could be a part of our special features
 Adding followers and following database
 
 ### Wiki update
+
+### Testing
+Making test cases
