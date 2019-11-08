@@ -81,7 +81,7 @@ A sign-up button allowed users to register a new account.
 The registration screen is where the User will create an account to be able to use MoodSwing. 
 
 ### Mood History
-The mood history is the ‘home page’. This is the first thing Users will see when they open the app if the User is already logged in. It will also show a history of all previous mood events.
+The mood history is the ‘home page’. This is the first thing Users will see upon logging in. It will also show a history of all previous mood events.
 
 ### My Profile Screen
 The My Profile Screen is the standard profile screen. Here the user can view and edit their own profile.
