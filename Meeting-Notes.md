@@ -48,11 +48,23 @@ additional planning plan for part 3 - [Google doc](https://docs.google.com/docum
 ### start refine UML
 
 ## November 5 - November 8(Part 3 due date)
-###    Followers/Following Functionality
+### Followers/Following Functionality
 
-Adding followers and following database
+### finish "following" feature
+- finish following screen fragment
+- finish database data structure design for following feature
+- finish communicator modification to support following feature
+- adding related UI elements for following feature
 
+### finish first version of map Activity
+- be able to attach location to moodEvent
+- be able to display all events that has location info on the map as a marker
+
+### finish detailed mood event fragment
+- be able to display detailed view of a mood event
+- provide edit and delete button
 ### Wiki update
+- regualr update
 
 ### Testing
-Making test cases
+Making more test cases for new activities and classes
