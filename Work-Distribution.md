@@ -48,5 +48,9 @@
 ### Jamie Kim
 
 ### Yahya
+Unit Testing
+Basic Layouts
+Social Situations User Story
+Basic functions (AM/PM and Date Formatting)
 
 ### Yinsong Tang
