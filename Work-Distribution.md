@@ -36,3 +36,17 @@
 - UML Class Diagram
 - Glossary and Information Sources
 - Story Points
+
+# Part 3
+
+### Gengyuan
+
+### Vinny
+
+### Dan Zhang
+
+### Jamie Kim
+
+### Yahya
+
+### Yinsong Tang
