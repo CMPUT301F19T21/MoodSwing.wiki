@@ -81,19 +81,19 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.01.01 |
-|Story Points| 5 |
+|Story Points| 8 |
 | Description | As a participant, I want to ask another participant to follow their most recent mood event so I can keep track of specific participants. |
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.02.01 |
-|Story Points| 6 |
+|Story Points| 7 |
 | Description | As a participant, I want to grant another participant permission to follow my most recent mood event so other participants can keep track of my moods. |
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.03.01 |
-|Story Points| 5 |
+|Story Points| 6 |
 | Description | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) so I can see who has most recently updated their moods quickly. |
 
 ## Geolocation and Maps
@@ -101,7 +101,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.01.01 |
-|Story Points| 8 |
+|Story Points| 3 |
 | Description | As a participant, I want to optionally attach my current location to a mood event so I can track where I've been |
 
 | Type | Description |
