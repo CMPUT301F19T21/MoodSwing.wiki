@@ -6,7 +6,7 @@
 - Dan Zhang - wqxxzd
 - Ji Heon Kim - jamiejiheonkim
 - Yinsong Tang - yinsongtang
-- Yahya Kisana - ykisana
+- Yahya Kisana - ykisana, mkisana
 
 ### Project Part 2 Deliverables:
 - Product Backlog
