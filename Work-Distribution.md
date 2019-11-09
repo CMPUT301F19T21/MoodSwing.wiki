@@ -66,3 +66,6 @@
 - Basic functions (AM/PM and Date Formatting)
 
 ### Yinsong Tang
+- Intent Testing
+- Edit mood function
+- View mood detail function
