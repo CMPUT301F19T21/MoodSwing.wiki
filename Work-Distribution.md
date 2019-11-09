@@ -53,6 +53,11 @@
 ### Dan Zhang
 
 ### Jamie Kim
+- Map integration
+- Mood Location
+- Display of all the user's mood locations 
+- Ability to disable/enable location services
+- Documentation
 
 ### Yahya
 - Unit Testing
