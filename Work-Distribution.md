@@ -52,6 +52,11 @@
 
 ### Dan Zhang
 
+- UML Diagram Update
+- Add mood recycler view implementation
+- Basic functions for mood list & adding mood
+- Basic filter fragment implementation
+
 ### Jamie Kim
 - Map integration
 - Mood Location
