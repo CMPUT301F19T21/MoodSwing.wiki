@@ -40,6 +40,13 @@
 # Part 3
 
 ### Gengyuan
+- set up firebase firestore
+- login/reg
+- mainactivty navigation/ fragment switching
+- "following feature" implementation/ management screen
+- communicator class
+- backlog/update glossary
+- xml layouts design
 
 ### Vinny
 - Documentation
