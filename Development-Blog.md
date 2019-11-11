@@ -3,8 +3,8 @@
 * None
 
 ### Following feature:
-* need modify reg screen make sure username unique, since sending request rely on username
-* (optional) when sending a request, check if username exist and prompt user to re enter.
+* **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
+* **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
 * need to set up rules so you dont send request to people that are already in your following list (including youself)
 * adding unfollow feature, so a user can unfollow someone
 * (optional) adding drop out feature and a new list in managementscreen showing who is following you, so you can stop someone who is in your permittedList from following
