@@ -5,10 +5,10 @@
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
 * **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
-* need to set up rules so you dont send request to people that are already in your following list (including youself)
-* adding unfollow feature, so a user can unfollow someone
+* **(done)** <del>need to set up rules so you dont send request to people that are already in your following list (including youself)
+* **(done)** <del>adding unfollow feature, so a user can unfollow someone
 * (optional) adding drop out feature and a new list in managementscreen showing who is following you, so you can stop someone who is in your permittedList from following
-* (optional) add a pop up notification fragment on mainactivity, so when the first time there is a new request, user will get a pop window (when they are in mainactivity or as soon as they get back to mainactivity).
+* **(done)** <del>(optional) add a pop up notification fragment on mainactivity, so when the first time there is a new request, user will get a pop window (when they are in mainactivity or as soon as they get back to mainactivity).
 
 ### Management Screen:
 * add "profile viewing" fragment for every user request and following
@@ -19,7 +19,7 @@
 * UI design - a fragment with buttons, each button corresponding to one mood. icon can be imported by vector asserts and then make them all grey.
 
 ### Editing feature:
-* need a better editing solution (maybe a dialogfragment or make detailed mood fragment versatile)
+* **(done)** <del>need a better editing solution (maybe a dialogfragment or make detailed mood fragment versatile)
 
 ### Deletion:
 * adding multiple select deletion support
