@@ -1,6 +1,6 @@
 # Notes
 ### Known bugs:
-* None
+* (Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
 
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
@@ -14,9 +14,9 @@
 * add "profile viewing" fragment for every user request and following
 
 ### Filter feature (part 4):
-* implement this feature
-* solve the conflicts between following and filter feature, (ideas: 1. nest a query in following feature, so it is indipendent of local data 2. hide cardView instead of not creating them)
-* UI design - a fragment with buttons, each button corresponding to one mood. icon can be imported by vector asserts and then make them all grey.
+* **(done)** <del>implement this feature
+* **(done)** <del>solve the conflicts between following and filter feature, (ideas: 1. nest a query in following feature, so it is indipendent of local data 2. hide cardView instead of not creating them)
+* **(done)** <del>UI design - a fragment with buttons, each button corresponding to one mood. icon can be imported by vector asserts and then make them all grey.
 
 ### Editing feature:
 * **(done)** <del>need a better editing solution (maybe a dialogfragment or make detailed mood fragment versatile)
