@@ -2,6 +2,7 @@
 ### Known bugs:
 * **(fixed)** <del>(Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
 * (Part4) adding location in newMoodAct is bugged when google play services is down.
+* the time and date of a moodEvent is created by using local machine clock. should use timestamp field
 
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
