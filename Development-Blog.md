@@ -1,7 +1,7 @@
 # Notes
 ### Known bugs:
-* (Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
-* (Part4) adding location in newMoodAct is bugged.
+* **(fixed)** <del>(Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
+* (Part4) adding location in newMoodAct is bugged when google play services is down.
 
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
