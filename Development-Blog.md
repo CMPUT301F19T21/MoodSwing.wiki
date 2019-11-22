@@ -26,6 +26,7 @@
 * more moodType and emoticon
 * add a more direct color representation for each moodType
 * find a natural way to show more optional mood field on a moodEvent card
+* really small screen size can produce unwanted UI layout (when height is half, adding button will overlay other buttons)
 
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
@@ -58,11 +59,6 @@
 * group layout/class to package for better readability
 * naming consistency (for views and variables)
 * replace naive code with better algorithm
-
-### UI:
-* adding animation
-* icon design
-* continue perfect UI layout for less glitch
 
 
 
