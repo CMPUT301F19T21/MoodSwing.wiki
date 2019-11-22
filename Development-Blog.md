@@ -23,6 +23,9 @@
 * display custom emoticon and basic info
 * when click an event on map, open a fragment display detailed moodEvent info (maybe even provide some editing feature)
 
+### communicator
+* make moodList operations local to reduce the cost. 
+
 ### UI
 * more moodType and emoticon
 * add a more direct color representation for each moodType
