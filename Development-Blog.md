@@ -3,6 +3,7 @@
 * **(fixed)** <del>(Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
 * (Part4) adding location in newMoodAct is bugged when google play services is down.
 * the time and date of a moodEvent is created by using local machine clock. should use timestamp field
+* overlay fragment (moodDetailed frag for moodhistory and following) needs to block click to frag layout underneath it.
 
 ### upload Image:
 * prompt for image upload from device
