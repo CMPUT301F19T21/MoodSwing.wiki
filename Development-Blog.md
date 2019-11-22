@@ -32,6 +32,16 @@
 * (optional)adding multiple select deletion support
 * better prompt msg.
 
+### test cases
+* offline UI testing (mock firestore communication by create a mock communicator class)
+
+### documentation
+* need to be complete
+
+### Wiki update
+* UI mockup need to be updated
+* UML for part4
+
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
 * **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
