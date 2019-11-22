@@ -42,6 +42,9 @@
 * UI mockup need to be updated
 * UML for part4
 
+### General
+* using observer to oversee data change, instead of firebase event listener (for notifications)
+
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
 * **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
