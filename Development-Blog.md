@@ -4,6 +4,13 @@
 * (Part4) adding location in newMoodAct is bugged when google play services is down.
 * the time and date of a moodEvent is created by using local machine clock. should use timestamp field
 
+### upload Image:
+* prompt for image upload from device
+* compress image, translate to binary (maybe), upload to firestore (modify moodevent class/ or not)
+* questions: will this slow down many process that require moodEvent retrival? since each doc can be up to 10mb size
+* to prevent slowing down, maybe upload image by using an alternative collection, moodEvent class will store the reference of to that image in the alternative collection. Thus, only retrive image in a seperate process happens in parallel only when needed.
+* UI modification.
+
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
 * **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
