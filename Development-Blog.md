@@ -11,6 +11,22 @@
 * to prevent slowing down, maybe upload image by using an alternative collection, moodEvent class will store the reference of to that image in the alternative collection. Thus, only retrive image in a seperate process happens in parallel only when needed.
 * UI modification.
 
+### Map
+* to a fragment
+* address string. need to be generated with geo location
+* error handling - (1. no google play 2. gps is off 3. user deny location permission)
+* weird error msg (not important)
+* improve location info handling in adding Activity
+* custom map style using provided google api
+* for following screen(should be able to reuse fragment)
+* display custom emoticon and basic info
+* when click an event on map, open a fragment display detailed moodEvent info (maybe even provide some editing feature)
+
+### UI
+* more moodType and emoticon
+* add a more direct color representation for each moodType
+* find a natural way to show more optional mood field on a moodEvent card
+
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
 * **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
