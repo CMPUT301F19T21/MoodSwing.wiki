@@ -28,6 +28,10 @@
 * find a natural way to show more optional mood field on a moodEvent card
 * really small screen size can produce unwanted UI layout (when height is half, adding button will overlay other buttons)
 
+### Deletion:
+* (optional)adding multiple select deletion support
+* better prompt msg.
+
 ### Following feature:
 * **(done)** <del>need modify reg screen make sure username unique, since sending request rely on username
 * **(done)** <del>(optional) when sending a request, check if username exist and prompt user to re enter.
@@ -47,11 +51,7 @@
 ### Editing feature:
 * **(done)** <del>need a better editing solution (maybe a dialogfragment or make detailed mood fragment versatile)
 
-### Deletion:
-* adding multiple select deletion support
 
-### Map screen:
-* currently map screen will cause an error message "set_timerslack_ns write failed: operation not permitted" every time you get back from the map screen, it maybe caused by the xml layout file of the mapScreen / lifecycle of mapscreen/ google map api related / other. Will look into it in the future. (not causing instibility/ TA says its ok) 
 
 ### General:
 * clean code, reduce redundancy
