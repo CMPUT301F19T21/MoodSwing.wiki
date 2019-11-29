@@ -1,5 +1,7 @@
 # Notes
 
+# WE DONE IT!!! 
+
 ### Friday:
 * **(done)** <del> add a color state for each moodtype
 * **(done)** <del> prompt user - editing location feature
@@ -8,8 +10,8 @@
 * **(done)** <del> functionality - delete a image before upload. (in editmood, delete a image)
 * **(done)** <del> camera permission bug. (location permission should also be checked before enter cam)
 
-* **(done)**UI mockup
-* **(done)**UI boards
+* **(done)** <del> UI mockup
+* **(done)** <del> UI boards
 
 ### Known bugs:
 * **(fixed)** <del>(Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
