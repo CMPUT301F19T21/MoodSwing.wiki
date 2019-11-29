@@ -69,6 +69,8 @@ additional planning plan for part 3 - [Google doc](https://docs.google.com/docum
 ### Testing
 Making more test cases for new activities and classes
 
+# Part 4:
+
 ## Read Week
 ### UI change.
 - new navi bar
