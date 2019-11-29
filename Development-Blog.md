@@ -1,21 +1,15 @@
 # Notes
 
 ### Friday:
-* add a color state for each moodtype
-* prompt user - editing location feature
-* prompt user - sweep deletion
-* test storage. - delete.
-* functionality - delete a image before upload. (in editmood, delete a image)
-* camera permission bug. (location permission should also be checked before enter cam)
+* **(done)**add a color state for each moodtype
+* **(done)**prompt user - editing location feature
+* **(done)**prompt user - sweep deletion
+* **(done)**test storage. - delete.
+* **(done)**functionality - delete a image before upload. (in editmood, delete a image)
+* **(done)**camera permission bug. (location permission should also be checked before enter cam)
 
-
-
-* UI mockup
-* UI boards
-
-
-
-
+* **(done)**UI mockup
+* **(done)**UI boards
 
 ### Known bugs:
 * **(fixed)** <del>(Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
@@ -24,19 +18,19 @@
 * **(fixed)** <del>overlay fragment (moodDetailed frag for moodhistory and following) needs to block click to frag layout underneath it.
 
 ### upload Image:
-* **(fixed)** <del>prompt for image upload from device
-* **(fixed)** <del>UI modification.
+* **(done)** <del>prompt for image upload from device
+* **(done)** <del>UI modification.
 
 ### Map
-* **(fixed)** <del>to a fragment
-* **(fixed)** <del>address string. need to be generated with geo location
-* **(fixed)** <del>error handling - (1. no google play 2. gps is off 3. user deny location permission)
-* **(fixed)** <del>weird error msg (not important)
-* **(fixed)** <del>improve location info handling in adding Activity
-* **(fixed)** <del>ustom map style using provided google api
-* **(fixed)** <del>for following screen(should be able to reuse fragment)
-* **(fixed)** <del>display custom emoticon and basic info
-* **(fixed)** <del>when click an event on map, open a fragment display detailed moodEvent info (maybe even provide some editing feature)
+* **(done)** <del>to a fragment
+* **(done)** <del>address string. need to be generated with geo location
+* **(done)** <del>error handling - (1. no google play 2. gps is off 3. user deny location permission)
+* **(done)** <del>weird error msg (not important)
+* **(done)** <del>improve location info handling in adding Activity
+* **(done)** <del>ustom map style using provided google api
+* **(done)** <del>for following screen(should be able to reuse fragment)
+* **(done)** <del>display custom emoticon and basic info
+* **(done)** <del>when click an event on map, open a fragment display detailed moodEvent info (maybe even provide some editing feature)
 
 ### communicator
 * make moodList operations local to reduce the cost. 
