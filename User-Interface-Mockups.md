@@ -8,7 +8,7 @@
 ## Adobe XD file download:
 [UI-Mockup download link](https://drive.google.com/file/d/11CuUaHU9hwmkHY5GP1bemGIIHSnov_Fs/view?usp=sharing)
 ## Story Board Screen Descriptions:
-![overview1](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview1.pn)
+![overview1](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview1.png)
 ![overview2](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview2.png)
 ![overview3](https://github.com/CMPUT301F19T21/MoodSwing/blob/master/UI_mockup/UI_boards/overview3.png)
 
