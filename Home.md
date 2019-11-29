@@ -18,3 +18,8 @@
 - [Timeline Release Plan](https://github.com/CMPUT301F19T21/MoodSwing/wiki/Project-Timeline-Release-Plan)
 - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T21/MoodSwing/wiki/User-Interface-Mockups)
 - [Meeting Notes](https://github.com/CMPUT301F19T21/MoodSwing/wiki/Meeting-Notes)
+### Project Part 4 Deliverables:
+- [Object-Oriented Design](https://github.com/CMPUT301F19T21/MoodSwing/wiki/UML-Diagram)
+- [Timeline Release Plan](https://github.com/CMPUT301F19T21/MoodSwing/wiki/Project-Timeline-Release-Plan)
+- [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T21/MoodSwing/wiki/User-Interface-Mockups)
+- [Meeting Notes](https://github.com/CMPUT301F19T21/MoodSwing/wiki/Meeting-Notes)
