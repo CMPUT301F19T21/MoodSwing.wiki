@@ -1,36 +1,51 @@
 # Notes
+
+### Friday:
+* add a color state for each moodtype
+* prompt user - editing location feature
+* prompt user - sweep deletion
+* test storage. - delete.
+* functionality - delete a image before upload. (in editmood, delete a image)
+* camera permission bug. (location permission should also be checked before enter cam)
+
+
+
+* UI mockup
+* UI boards
+
+
+
+
+
 ### Known bugs:
 * **(fixed)** <del>(Part4) MainAcivtivity Fragment back stack bug. need to clear stack when switching between "history" and "following"
-* (Part4) adding location in newMoodAct is bugged when google play services is down.
-* the time and date of a moodEvent is created by using local machine clock. should use timestamp field
-* overlay fragment (moodDetailed frag for moodhistory and following) needs to block click to frag layout underneath it.
+* **(fixed)** <del>(Part4) adding location in newMoodAct is bugged when google play services is down.
+* **(fixed)** <del>the time and date of a moodEvent is created by using local machine clock. should use timestamp field
+* **(fixed)** <del>overlay fragment (moodDetailed frag for moodhistory and following) needs to block click to frag layout underneath it.
 
 ### upload Image:
-* prompt for image upload from device
-* compress image, translate to binary (maybe), upload to firestore (modify moodevent class/ or not)
-* questions: will this slow down many process that require moodEvent retrival? since each doc can be up to 10mb size
-* to prevent slowing down, maybe upload image by using an alternative collection, moodEvent class will store the reference of to that image in the alternative collection. Thus, only retrive image in a seperate process happens in parallel only when needed.
-* UI modification.
+* **(fixed)** <del>prompt for image upload from device
+* **(fixed)** <del>UI modification.
 
 ### Map
-* to a fragment
-* address string. need to be generated with geo location
-* error handling - (1. no google play 2. gps is off 3. user deny location permission)
-* weird error msg (not important)
-* improve location info handling in adding Activity
-* custom map style using provided google api
-* for following screen(should be able to reuse fragment)
-* display custom emoticon and basic info
-* when click an event on map, open a fragment display detailed moodEvent info (maybe even provide some editing feature)
+* **(fixed)** <del>to a fragment
+* **(fixed)** <del>address string. need to be generated with geo location
+* **(fixed)** <del>error handling - (1. no google play 2. gps is off 3. user deny location permission)
+* **(fixed)** <del>weird error msg (not important)
+* **(fixed)** <del>improve location info handling in adding Activity
+* **(fixed)** <del>ustom map style using provided google api
+* **(fixed)** <del>for following screen(should be able to reuse fragment)
+* **(fixed)** <del>display custom emoticon and basic info
+* **(fixed)** <del>when click an event on map, open a fragment display detailed moodEvent info (maybe even provide some editing feature)
 
 ### communicator
 * make moodList operations local to reduce the cost. 
 
 ### UI
-* more moodType and emoticon
-* add a more direct color representation for each moodType
-* find a natural way to show more optional mood field on a moodEvent card
-* really small screen size can produce unwanted UI layout (when height is half, adding button will overlay other buttons)
+* **(fixed)** <del>more moodType and emoticon
+* **(fixed)** <del>add a more direct color representation for each moodType
+* **(fixed)** <del>find a natural way to show more optional mood field on a moodEvent card
+* **(fixed)** <del>really small screen size can produce unwanted UI layout (when height is half, adding button will overlay other buttons)
 
 ### Deletion:
 * (optional)adding multiple select deletion support
