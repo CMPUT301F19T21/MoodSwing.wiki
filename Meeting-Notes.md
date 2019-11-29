@@ -88,4 +88,23 @@ Making more test cases for new activities and classes
 
 ## Nov 18th - 25th:
 ### test cases
-### start implementing "image uploading" feature
+### start implementing "image uploading" feature]
+### keep updating map fragments
+- fixed map error
+- made map a fragment
+
+### genenral
+- optimize fragment switching
+- polish prev activities
+
+## Nov 25th - 29th
+### UML update
+### UI mockup update
+### Documentation update
+### finish implementing google map functionality
+### making new emoticons and markers
+### polish image uploading related activity's functionality and stability
+### clean up app's permission
+### "recentImageBox" class for image caching
+### better "back button" functions between fragments
+
