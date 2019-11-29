@@ -1,12 +1,12 @@
 # Notes
 
 ### Friday:
-* **(done)**add a color state for each moodtype
-* **(done)**prompt user - editing location feature
-* **(done)**prompt user - sweep deletion
-* **(done)**test storage. - delete.
-* **(done)**functionality - delete a image before upload. (in editmood, delete a image)
-* **(done)**camera permission bug. (location permission should also be checked before enter cam)
+* **(done)** <del> add a color state for each moodtype
+* **(done)** <del> prompt user - editing location feature
+* **(done)** <del> prompt user - sweep deletion
+* **(done)** <del> test storage. - delete.
+* **(done)** <del> functionality - delete a image before upload. (in editmood, delete a image)
+* **(done)** <del> camera permission bug. (location permission should also be checked before enter cam)
 
 * **(done)**UI mockup
 * **(done)**UI boards
