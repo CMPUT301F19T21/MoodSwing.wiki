@@ -68,3 +68,22 @@ additional planning plan for part 3 - [Google doc](https://docs.google.com/docum
 
 ### Testing
 Making more test cases for new activities and classes
+
+## Read Week
+### UI change.
+- new navi bar
+- balance colors
+
+### cleaning/ optimize code
+
+### finished up remaining features for "following"
+- stop following someone
+- realtime notification
+
+### polish edit mood
+
+### implement filter functionality
+
+## Nov 18th - 25th:
+### test cases
+### start implementing "image uploading" feature
