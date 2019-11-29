@@ -19,12 +19,12 @@
 
 | User Story ID | Summary | Story Points | Completed? |
 | -- | -- | -- | -- |
-| US 02.01.01 | add a reason text to a mood event| 1 | Partial |
+| US 02.01.01 | add a reason text to a mood event| 1 | Yes |
 | US 03.01.01 | have a profile page with unique username | 2 | Yes |
-| US 02.02.01 | add photograph to a mood event | 4 | No |
+| US 02.02.01 | add photograph to a mood event | 4 | Yes |
 | US 02.03.01 | add social situation for a mood event | 2 | Yes |
 | US 04.02.01 | filter mood events| 6 | Yes |
-| US 06.02.01 | see a map of mood events (with their emotional states)| 10 | No |
-| US 06.03.01 | see a map of mood events (with ecmotional states and username) | 6 | No |
+| US 06.02.01 | see a map of mood events (with their emotional states)| 10 | Yes |
+| US 06.03.01 | see a map of mood events (with ecmotional states and username) | 6 | Yes |
 
 ### Part 4 total points: 31
