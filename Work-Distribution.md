@@ -81,3 +81,17 @@
 - Intent Test
 - Edit mood function
 - View mood detail function
+
+# Part 3
+
+### Gengyuan
+
+### Vinny
+
+### Dan Zhang
+
+### Jamie Kim
+
+### Yahya
+
+### Yinsong Tang
