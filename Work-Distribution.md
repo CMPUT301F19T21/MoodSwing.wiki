@@ -89,6 +89,9 @@
 ### Vinny
 
 ### Dan Zhang
+- Adding characters and words check for reason for AddMood and EditMood
+- Adding back button and its functionality for AddMood
+- UML fixes
 
 ### Jamie Kim
 - Detail mood from the map functionality
