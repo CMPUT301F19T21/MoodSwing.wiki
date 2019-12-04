@@ -82,7 +82,7 @@
 - Edit mood function
 - View mood detail function
 
-# Part 3
+# Part 4
 
 ### Gengyuan
 
@@ -91,6 +91,10 @@
 ### Dan Zhang
 
 ### Jamie Kim
+- Detail mood from the map functionality
+- Followings' moods on the map
+- Longitude and latitude storage in firestore
+- Deletion and updating the map instantly
 
 ### Yahya
 
