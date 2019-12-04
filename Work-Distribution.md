@@ -89,7 +89,7 @@
 ### Vinny
 
 ### Dan Zhang
-- Adding characters and words check for reason for AddMood and EditMood
+- Adding characters and words check for reason
 - Adding back button and its functionality for AddMood
 - UML fixes
 
