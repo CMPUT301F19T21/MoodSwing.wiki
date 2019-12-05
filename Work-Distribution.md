@@ -87,6 +87,10 @@
 ### Gengyuan
 
 ### Vinny
+- UML
+- Testing
+- Documentation
+- Add photo communicator for firebase
 
 ### Dan Zhang
 - Adding characters and words check for reason
