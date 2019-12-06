@@ -104,5 +104,9 @@
 - Deletion and updating the map instantly
 
 ### Yahya
+- Wiki Update (UI)
+- Time Zone Sync
+- Update Unit Tests
+- Navigation fix
 
 ### Yinsong Tang
