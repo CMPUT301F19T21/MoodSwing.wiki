@@ -110,3 +110,6 @@
 - Navigation fix
 
 ### Yinsong Tang
+- Take picture from camera and gallery
+- Image retrieve from firestore
+- Showing Image in mood detail 
