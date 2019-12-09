@@ -86,7 +86,7 @@
 
 ### Gengyuan
 - UI re-design and xml layout files
-- finish and polish following related features
+- polish following related features
 - map fragment related functions
 - polish location/camera permission requests
 - implementing RecentImageBox class, a caching feature for image request
