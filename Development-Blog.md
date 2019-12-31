@@ -4,11 +4,12 @@
 
 ### Mood Swing Rework
 
+Code Reuse:
 - <del> fix filter adapter
 - <del> group all constance one place
 - <del> group moodtype image set up to Utility class
 - <del> group mood name set up to utility class
-- <del> make communicator offline to reduce traffic
+
 
 - change imagebox to also store location cache
 - server
@@ -19,6 +20,7 @@
 - error handling: roll back when failed upload
 
 Traffic: 
+- <del> make communicator offline to reduce traffic </del> (now partially offline)
 - implement local database to fully offline local data
 - design a local storage system to store moodData and possibly image data
 
