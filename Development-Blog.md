@@ -1,5 +1,41 @@
 # Notes
 
+## For fun:
+
+### Mood Swing Rework
+
+- <del> fix filter adapter
+- <del> group all constance one place
+- <del> group moodtype image set up to Utility class
+- <del> group mood name set up to utility class
+- <del> make communicator offline to reduce traffic
+
+- change imagebox to also store location cache
+- server
+- <del> observer
+- polish and fix bugs surround main activity (need to dig into life cycles and saveInstance)
+- button viberation/ beep
+- long press
+- error handling: roll back when failed upload
+
+Traffic: 
+- implement local database to fully offline local data
+- design a local storage system to store moodData and possibly image data
+
+New Functionalities:
+- new functionality: social feature/commet
+- rework following page (search functionality)
+- rework profile page, with profile photo
+- new functionality: display image on adapter
+
+Map
+- map rework, cluster and dynamic camera
+- redesign mood edit
+
+Firestore
+- firestore rules
+
+
 # WE DONE IT!!! 
 
 ### Friday:
