@@ -1,7 +1,7 @@
 # Welcome to the MoodSwing wiki!
 
 ### Team members:
-- Vinny Baijoo - Vinny51
+- Vinny - Vinny51
 - Gengyuan Huang - gengyuanhuang
 - Dan Zhang - wqxxzd
 - Ji Heon Kim - jamiejiheonkim
